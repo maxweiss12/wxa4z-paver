@@ -68,7 +68,6 @@ As opposed to the other skills which use the **`ZSystem-Registry-v2.json`** file
            "service.support.personal"
          ],
          "properties": {
-           "sysplexName": "AQFTPLEX",
            "systemName": "VS01_003"
          }
        },
@@ -95,14 +94,7 @@ As opposed to the other skills which use the **`ZSystem-Registry-v2.json`** file
          ],
          "child": [
            "endpoint.zosmf.personal.softwaremanagement"
-         ],
-         "properties": {
-           "host": "<hostIP>",
-           "port": <hostPort>,
-           "servesComponentRefs": [
-             "zos.personal"
-           ]
-         }
+         ]
        },
        {
          "id": "endpoint.zosmf.personal.softwaremanagement",
@@ -185,7 +177,6 @@ As opposed to the other skills which use the **`ZSystem-Registry-v2.json`** file
            "transferId": "<transfer_id>",
            "transferKey": "<transfer_pw>",
            "priority": 100,
-           "url": "https://<hostIP>:<hostPort>/zosmf",
            "sysName": "VS01",
            "verifyTls": false,
            "isVerifySSL": false
@@ -197,44 +188,8 @@ As opposed to the other skills which use the **`ZSystem-Registry-v2.json`** file
 
    </details>
 
-2. Once copied and saved locally, you will need to customize the sections outlined below. For full details on configuring the registry file, review the official IBM Docs page...
 
-   Locate the section within the JSON beginning with `service.zosmf.personal`, as shown below:
-
-   <details markdown="1">
-   <summary><strong>service.zosmf.personal</strong>: click to expand full JSON</summary>
-
-   `````jsonc
-   {
-     "id": "service.zosmf.personal",
-     "type": "service",
-     "kind": "zosmf",
-     "name": "z/OSMF on PLPSC",
-     "description": "z/OSMF environment for PLPSC managing z/OS system AQFT.",
-     "parent": [
-       "zos.personal"
-     ],
-     "child": [
-       "endpoint.zosmf.personal.softwaremanagement"
-     ],
-     "properties": {
-       "host": "<hostIP>",
-       "port": <hostPort>,
-       "servesComponentRefs": [
-         "zos.personal"
-       ]
-     }
-   },
-   `````
-
-   </details>
-
-   In the above snippet, replace `<hostIP>` and `<hostPort>` with the **Public IP** of your **zD&T environment** you provisioned previously and the corresponding **z/OSMF port** (`10443` if using zD&T):
-
-
-
-
-3. Next, locate the section beginning with `endpoint.zosmf.personal.softwaremanagement` as shown below:
+2. Next, locate the section beginning with `endpoint.zosmf.personal.softwaremanagement` as shown below:
 
    <details markdown="1">
    <summary><strong>endpoint.zosmf.personal.softwaremanagement section</strong>: click to expand full JSON</summary>
@@ -331,7 +286,6 @@ As opposed to the other skills which use the **`ZSystem-Registry-v2.json`** file
        "transferId": "<transfer_id>",
        "transferKey": "<transfer_pw>",
        "priority": 100,
-       "url": "https://<hostIP>:<hostPort>/zosmf",
        "sysName": "VS01",
        "verifyTls": false,
        "isVerifySSL": false
@@ -351,9 +305,6 @@ As opposed to the other skills which use the **`ZSystem-Registry-v2.json`** file
       - replace `<transfer_id>` with the value of your unique **Transfer ID** that you generated previously
     - `"transferKey": "<transfer_pw>",`
       - replace `<transfer_pw>` with the value of your unique **Transfer password** that you generated previously
-    - `"url": "https://<hostIP>:<hostPort>/zosmf",`
-      - Replace the `<hostIP>` and `<hostPort>` values similarly as above
-
 
 5. Once fully customized and saved locally, upload your modified registry file to your Chat session by clicking on the **`Files`** left-hand menu option:
    
