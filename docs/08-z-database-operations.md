@@ -25,30 +25,30 @@ Data sources:
 ### Db2 System Information
 
 ```
-How many active threads are currently connected to Db2 subsystem DDD1 on TIVLP11?
+How many active threads are currently connected to Db2 subsystem DBD1 on TIVLP11?
 ```
 
 <img src="image-86.png" alt="alt text" width="60%">
 
 
 ```
-List all active bufferpools on DDD1 Db2 subsystem
+List all active bufferpools on DBD1 Db2 subsystem
 ```
 
 <img src="image-88.png" alt="alt text" width="60%">
 
 ```
-What are the ZPARM values for IRLMPRC and IRLMSID on DDD1 db2 subsystem
+What are the ZPARM values for IRLMPRC and IRLMSID on DBD1 db2 subsystem
 ```
 
 ```
-We are getting Db2 lock timeouts on subsystem DDD1 (TIVLP11). Which application is causing it?
+We are getting Db2 lock timeouts on subsystem DBD1 (TIVLP11). Which application is causing it?
 ```
 <img src="image-97.png" alt="alt text" width="60%">
 
 
 ```
-Is db2 subsystem DDD1 healthy?
+Is db2 subsystem DBD1 healthy?
 ```
 <img src="image-112.png" alt="alt text" width="60%">
 
@@ -56,14 +56,14 @@ Is db2 subsystem DDD1 healthy?
 ### Db2 Catalog Queries
 
 ```
-What are the columns and their data types for table SYSIBM.SYSTABLESPACE on the DDD1 Db2 subsystem?
+What are the columns and their data types for table SYSIBM.SYSTABLESPACE on the DBD1 Db2 subsystem?
 ```
 <img src="image-98.png" alt="alt text" width="60%">
 
 
 
 ```
-How many tables exists on DDD1 Db2 subsystem where CREATOR is NOT SYSIBM ?
+How many tables exists on DBD1 Db2 subsystem where CREATOR is NOT SYSIBM ?
 ```
 <img src="image-99.png" alt="alt text" width="60%">
 
